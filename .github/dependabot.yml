@@ -19,3 +19,10 @@ updates:
     labels:
       - 'dependencies'
     rebase-strategy: 'auto'
+    groups:
+      npm-minor-and-patch:
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
