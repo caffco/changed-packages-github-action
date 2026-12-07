@@ -234,7 +234,7 @@ __metadata:
     "@biomejs/biome": "npm:^2.6.9"
     "@changesets/cli": "npm:^3.1.0"
     "@changesets/get-release-plan": "npm:^5.0.3"
-    "@changesets/git": "npm:^4.0.1"
+    "@changesets/git": "npm:^4.0.2"
     "@manypkg/get-packages": "npm:^3.1.0"
     "@types/node": "npm:^26.0.0"
     "@vitest/coverage-v8": "npm:^5.1.2"
@@ -371,19 +371,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@changesets/git@npm:^4.0.1":
-  version: 4.0.1
-  resolution: "@changesets/git@npm:4.0.1"
-  dependencies:
-    "@changesets/errors": "npm:^1.0.0"
-    "@changesets/types": "npm:^7.0.0"
-    "@manypkg/get-packages": "npm:^3.1.0"
-    picomatch: "npm:^4.0.4"
-    tinyexec: "npm:^1.3.0"
-  checksum: 10c0/b548ecfafb238ff477a793e4ee91c1fe818274b9ea5b6d5a9d619f75a915ad27831f2accf2edce77da57f918bf1009b59cca2c5aaa7288db4b266f87872c2c23
-  languageName: node
-  linkType: hard
-
 "@changesets/git@npm:^4.0.2":
   version: 4.0.2
   resolution: "@changesets/git@npm:4.0.2"
@@ -435,13 +422,6 @@ __metadata:
   dependencies:
     "@changesets/types": "npm:^7.1.0"
   checksum: 10c0/b9fee0dca58e271030f79d868a54b96801692ecdb94cc109a192d2eee87f2042dcd0e2f8c96da5b3f35a832bb8b7371586e300acc0a0e22b4fd75b5145b260bb
-  languageName: node
-  linkType: hard
-
-"@changesets/types@npm:^7.0.0":
-  version: 7.0.0
-  resolution: "@changesets/types@npm:7.0.0"
-  checksum: 10c0/494e09ff94968c1c81521f5ac8c6ab60a1e30d7d0cd9ea7f83c2cbac92efba38b03e008ee6fb4592d90b05d69bad864b6ae8155827d52a51c652f5c24d36ec83
   languageName: node
   linkType: hard
 
@@ -2198,13 +2178,6 @@ __metadata:
   version: 6.2.4
   resolution: "tinybench@npm:6.2.4"
   checksum: 10c0/a5ca5727be05157819bc196e4a53f01b97fac84bff70e2966dc71946b1b90119f3e666a8ac37e3acb2bc9997fd2a031051f9a3309e7655aedd5acd0efcfc7046
-  languageName: node
-  linkType: hard
-
-"tinyexec@npm:^1.3.0":
-  version: 1.3.0
-  resolution: "tinyexec@npm:1.3.0"
-  checksum: 10c0/e9b89f97489d2aab2cef408da279e6b32547e738d1275032ccb8fd0028a006d93eb70fc51c6cffd9fc2f5aca6c2a273d8b6f73b52d46ee5116da6b94969ef958
   languageName: node
   linkType: hard
 
